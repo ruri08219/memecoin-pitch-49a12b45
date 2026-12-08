@@ -1,10 +1,8 @@
 # One-Line Memecoin Pitch
 
-<!-- PENDING-KIT: insert the exact LIVE badge lines from the kit's
-     requirements readme_template (referral e2sxs7f4) here before bundling.
-     The kit archive could not be extracted in the build turn (execution-risk
-     flag); the follow-up turn must add the badge lines verbatim from the
-     kit before the bundle step. -->
+[![make.fun](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45?ref=e2sxs7f4)
+[![rank](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/ruri08219/memecoin-pitch-49a12b45/rank.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45?ref=e2sxs7f4)
+[![reward](https://make.fun/badge/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45/ruri08219/memecoin-pitch-49a12b45/reward.svg)](https://make.fun/bounty/u-ninetynine99-n-one-line-memecoin-pitch-49a12b45?ref=e2sxs7f4)
 
 A made-up memecoin, pitched in a single funny sentence with a completely
 straight face. Built for the make.fun bounty
